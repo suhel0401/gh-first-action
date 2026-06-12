@@ -8,3 +8,7 @@ jobs:
       run: echo "Hello World"
     - name: print goodbye
       run: echo "Done -bye!"
+    - name: print output
+      run: |
+           echo "First output"
+           echo "Second output"
